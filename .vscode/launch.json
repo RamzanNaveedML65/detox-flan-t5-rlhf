@@ -1,0 +1,53 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Train summarizer (LoRA)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "detox.train_sft",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONUTF8": "1",
+        "TOKENIZERS_PARALLELISM": "false"
+      }
+    },
+    {
+      "name": "2. Detoxify (PPO)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "detox.train_ppo",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONUTF8": "1",
+        "TOKENIZERS_PARALLELISM": "false"
+      }
+    },
+    {
+      "name": "3. Evaluate",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "detox.evaluate",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONUTF8": "1",
+        "TOKENIZERS_PARALLELISM": "false"
+      }
+    },
+    {
+      "name": "4. Try one dialogue",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "detox.infer",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONUTF8": "1",
+        "TOKENIZERS_PARALLELISM": "false"
+      }
+    }
+  ]
+}
